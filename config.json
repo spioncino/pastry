@@ -1,0 +1,22 @@
+{
+  "variant": 48,
+  "nodes": 1050,
+  "queries": 16500,
+  "duration_s": 600,
+  "seeds": [4801, 4802, 4803],
+  "failure_fraction": 0.04,
+  "churn_period_s": 24,
+  "churn_downtime_s": 12,
+  "shock_start_s": 300,
+  "shock_downtime_s": 60,
+  "interval_s": 2,
+  "id_bits": 32,
+  "digit_bits": 4,
+  "leaf_per_side": 8,
+  "heartbeat_s": 4,
+  "first_heartbeat_s": 1,
+  "base_link_ms": 0.18,
+  "euclidean_link_ms": 0.60,
+  "peer_timeout_ms": 4.0,
+  "lookup_deadline_ms": 1800.0
+}
